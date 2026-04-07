@@ -15,7 +15,7 @@ export default function Hero() {
   const opacity = useTransform(scrollYProgress, [0, 1], [1, 0]);
 
   return (
-    <section ref={ref} className="relative min-h-[95vh] md:min-h-screen w-full overflow-hidden flex flex-col items-center justify-center bg-background border-b border-border transition-colors duration-300 pt-24 pb-48 md:pb-60">
+    <section ref={ref} className="relative min-h-[60vh] md:min-h-[70vh] w-full overflow-hidden flex flex-col items-center justify-center bg-background border-b border-border transition-colors duration-300 pt-12 pb-24 md:pb-32">
 
       {/* Background Image - Absolute Direct Clarity */}
       <div className="absolute inset-0 z-0">
@@ -49,9 +49,9 @@ export default function Hero() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
           <motion.button
-            whileHover={{ scale: 1.05, boxShadow: "0 0 25px rgba(10, 147, 150, 0.4)" }}
+            whileHover={{ scale: 1.05, boxShadow: "0 0 25px rgba(17, 55, 92, 0.4)" }}
             whileTap={{ scale: 0.98 }}
-            className="bg-primary text-white px-10 py-4 rounded-xl text-lg font-black tracking-widest uppercase shadow-2xl transition-all w-full sm:w-auto"
+            className="bg-primary text-primary-foreground px-10 py-4 rounded-xl text-lg font-black tracking-widest uppercase shadow-2xl transition-all w-full sm:w-auto border-2 border-primary/20"
           >
             Academic Catalog
           </motion.button>
@@ -59,7 +59,7 @@ export default function Hero() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.98 }}
-            className="bg-white/10 backdrop-blur-xl text-white border-2 border-white/20 hover:bg-white/20 px-10 py-4 rounded-xl text-lg font-black tracking-widest uppercase shadow-2xl transition-all w-full sm:w-auto"
+            className="bg-primary/10 backdrop-blur-xl text-white border-2 border-white/40 hover:bg-primary/20 px-10 py-4 rounded-xl text-lg font-black tracking-widest uppercase shadow-2xl transition-all w-full sm:w-auto"
           >
             Admissions 2026
           </motion.button>
@@ -81,8 +81,8 @@ export default function Hero() {
             { label: "Years of Legacy", val: "22+" }
           ].map((stat, i) => (
             <div key={i} className="text-center group border-r border-border/30 last:border-0 hover:bg-primary/5 transition-colors p-2 rounded-xl">
-              <p className="text-3xl md:text-4xl font-black text-primary tracking-tighter mb-1">{stat.val}</p>
-              <p className="text-[10px] md:text-xs font-black text-muted-foreground uppercase tracking-widest leading-none group-hover:text-foreground transition-colors">{stat.label}</p>
+              <p className="text-4xl md:text-5xl font-black text-primary tracking-tighter mb-2">{stat.val}</p>
+              <p className="text-xs md:text-sm font-black text-muted-foreground uppercase tracking-widest leading-none group-hover:text-foreground transition-colors">{stat.label}</p>
             </div>
           ))}
         </div>

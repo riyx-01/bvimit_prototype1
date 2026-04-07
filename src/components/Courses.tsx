@@ -65,38 +65,38 @@ export default function Courses() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="group bg-card p-10 rounded-[2.5rem] border border-border/50 shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all duration-500 relative overflow-hidden"
+              className="group neu-box p-12 relative overflow-hidden"
             >
               {/* Decorative accent */}
-              <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700" />
+              <div className="absolute top-0 right-0 w-48 h-48 bg-primary/5 rounded-full -mr-24 -mt-24 group-hover:scale-150 transition-transform duration-700" />
               
-              <div className="flex items-start gap-6 mb-8">
-                <div className="p-4 bg-primary/10 rounded-2xl text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-500">
-                  <course.icon className="h-8 w-8" />
+              <div className="flex items-start gap-8 mb-10">
+                <div className="p-5 bg-primary/10 rounded-2xl text-primary group-hover:bg-primary group-hover:text-white shadow-inner transition-colors duration-500">
+                  <course.icon className="h-10 w-10" />
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold text-foreground mb-1">{course.title}</h3>
-                  <p className="text-primary font-bold text-sm tracking-wide">{course.duration}</p>
+                  <h3 className="text-3xl md:text-4xl font-extrabold text-foreground mb-2 leading-tight">{course.title}</h3>
+                  <p className="text-primary font-black text-base tracking-widest uppercase">{course.duration}</p>
                 </div>
               </div>
 
-              <p className="text-muted-foreground leading-relaxed mb-8 text-lg">
+              <p className="text-muted-foreground leading-relaxed mb-10 text-xl font-medium">
                 {course.description}
               </p>
 
-              <div className="flex flex-wrap gap-3 mb-10">
+              <div className="flex flex-wrap gap-4 mb-12">
                 {course.highlights.map((item, hIdx) => (
-                  <span key={hIdx} className="px-4 py-1.5 bg-muted/50 text-muted-foreground rounded-full text-xs font-bold border border-border/30">
+                  <span key={hIdx} className="px-5 py-2 bg-muted/50 text-foreground rounded-full text-sm font-black border border-border/30">
                     {item}
                   </span>
                 ))}
               </div>
 
-              <div className="flex items-center justify-between pt-4 border-t border-border/50">
-                <Button size="lg" className="rounded-full px-8 shadow-md hover:shadow-lg transition-all">
+              <div className="flex items-center justify-between pt-8 border-t border-border/50">
+                <Button size="lg" className="rounded-full px-10 h-14 font-black uppercase tracking-wide text-sm shadow-xl">
                   Course Details
                 </Button>
-                <Button variant="ghost" className="text-primary font-bold hover:bg-transparent">
+                <Button variant="ghost" className="text-primary font-black text-lg hover:bg-transparent tracking-wide">
                   Curriculum →
                 </Button>
               </div>

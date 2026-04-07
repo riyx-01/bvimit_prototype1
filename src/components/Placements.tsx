@@ -91,7 +91,7 @@ export default function Placements() {
         </div>
 
         {/* Stats Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-24">
           {stats.map((stat, index) => (
             <motion.div
               key={index}
@@ -99,14 +99,14 @@ export default function Placements() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="group bg-card p-8 rounded-3xl border border-border/50 hover:border-primary/50 transition-all duration-300"
+              className="group neu-box p-10 relative overflow-hidden"
             >
-              <div className="mb-6 inline-block p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-500">
-                <stat.icon className="h-6 w-6" />
+              <div className="mb-8 inline-block p-4 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-500">
+                <stat.icon className="h-8 w-8" />
               </div>
-              <div className="text-4xl font-black text-foreground mb-1 tracking-tighter">{stat.number}</div>
-              <p className="text-xs font-black text-primary uppercase tracking-widest mb-3 opacity-60">{stat.label}</p>
-              <p className="text-sm text-muted-foreground font-bold">{stat.description}</p>
+              <div className="text-5xl font-black text-foreground mb-2 tracking-tighter">{stat.number}</div>
+              <p className="text-sm font-black text-primary uppercase tracking-widest mb-4">{stat.label}</p>
+              <p className="text-base text-muted-foreground font-bold">{stat.description}</p>
             </motion.div>
           ))}
         </div>
@@ -117,16 +117,16 @@ export default function Placements() {
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="bg-primary/5 border border-primary/20 rounded-[3rem] p-8 md:p-16 relative overflow-hidden"
+          className="neu-box bg-primary/5 p-12 md:p-20 relative overflow-hidden"
         >
           {/* Decorative shapes */}
-          <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-[100px] -mr-32 -mt-32" />
+          <div className="absolute top-0 right-0 w-80 h-80 bg-primary/10 rounded-full blur-[100px] -mr-40 -mt-40" />
           
-          <h3 className="text-3xl font-extrabold text-foreground text-center mb-16 relative z-10">
+          <h3 className="text-4xl font-extrabold text-foreground text-center mb-20 relative z-10">
             Top Recruiting <span className="text-primary italic">Partners</span>
           </h3>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 relative z-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 relative z-10">
             {topCompanies.map((company, index) => (
               <motion.div
                 key={index}
@@ -134,11 +134,11 @@ export default function Placements() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.05 }}
                 viewport={{ once: true }}
-                whileHover={{ scale: 1.05 }}
-                className="bg-card/80 backdrop-blur rounded-[1.5rem] p-6 text-center shadow-md hover:shadow-xl transition-all duration-300 border border-border/50 group"
+                whileHover={{ scale: 1.1, y: -10 }}
+                className="neu-box bg-background/80 backdrop-blur p-8 text-center border border-border/30 group"
               >
-                <div className="text-base font-bold text-muted-foreground mb-3 group-hover:text-primary transition-colors">{company.name}</div>
-                <div className="text-2xl font-black text-primary tracking-tighter">{company.package}</div>
+                <div className="text-lg font-bold text-muted-foreground mb-4 group-hover:text-primary transition-colors">{company.name}</div>
+                <div className="text-3xl font-black text-primary tracking-tighter">{company.package}</div>
               </motion.div>
             ))}
           </div>

@@ -88,7 +88,7 @@ export default function Announcements() {
           </motion.div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {announcements.map((announcement, index) => (
             <motion.a
               key={index}
@@ -99,30 +99,30 @@ export default function Announcements() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="group bg-card hover:bg-muted/50 p-6 rounded-2xl border border-border/50 hover:border-primary/50 transition-all duration-300 block relative"
+              className="group neu-box p-8 block relative hover:-translate-y-2 hover:scale-[1.02]"
             >
-              <div className="flex items-center justify-between mb-4">
-                <span className={`px-3 py-1 rounded-md text-[10px] font-black uppercase tracking-widest ${getTypeColor(announcement.type)} bg-opacity-20`}>
+              <div className="flex items-center justify-between mb-6">
+                <span className={`px-4 py-1.5 rounded-md text-xs font-black uppercase tracking-widest ${getTypeColor(announcement.type)} bg-opacity-20`}>
                   {announcement.type}
                 </span>
                 {announcement.urgent && (
-                  <div className="flex items-center gap-1">
-                    <div className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
-                    <span className="text-[10px] font-black text-red-500 uppercase tracking-tighter">New</span>
+                  <div className="flex items-center gap-2">
+                    <div className="w-3 h-3 rounded-full bg-red-500 animate-ping" />
+                    <span className="text-xs font-black text-red-500 uppercase tracking-tighter">New</span>
                   </div>
                 )}
               </div>
 
-              <h3 className="text-lg font-bold text-foreground mb-6 line-clamp-2 leading-tight group-hover:text-primary transition-colors">
+              <h3 className="text-2xl md:text-3xl font-extrabold text-foreground mb-8 line-clamp-3 leading-tight group-hover:text-primary transition-colors">
                 {announcement.title}
               </h3>
 
-              <div className="flex items-center justify-between pt-4 border-t border-border/30">
-                <div className="flex items-center text-muted-foreground text-xs font-bold">
-                  <Calendar className="h-3.5 w-3.5 mr-1.5 text-primary" />
+              <div className="flex items-center justify-between pt-6 border-t border-border/30 mt-auto">
+                <div className="flex items-center text-muted-foreground text-sm font-bold">
+                  <Calendar className="h-5 w-5 mr-3 text-primary" />
                   {announcement.date}
                 </div>
-                <ExternalLink className="h-4 w-4 text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-1" />
+                <ExternalLink className="h-6 w-6 text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-2" />
               </div>
             </motion.a>
           ))}

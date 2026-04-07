@@ -140,9 +140,9 @@ export default function Navbar() {
                     onMouseLeave={() => setActiveDropdown(null)}
                     ref={activeDropdown === item.name ? dropdownRef : null}
                   >
-                    <button className="flex items-center gap-1 text-foreground/70 hover:text-primary font-bold text-xs uppercase tracking-widest px-3 py-2 rounded-md transition-all duration-200">
+                    <button className="flex items-center gap-1 text-foreground/70 hover:text-primary font-bold text-sm uppercase tracking-wide px-3 py-2 rounded-md transition-all duration-200">
                       {item.name}
-                      <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-300 ${activeDropdown === item.name ? "rotate-180" : ""}`} />
+                      <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${activeDropdown === item.name ? "rotate-180" : ""}`} />
                     </button>
 
                     <AnimatePresence>
@@ -165,7 +165,7 @@ export default function Navbar() {
                                   {dropItem.icon}
                                 </div>
                                 <div>
-                                  <h4 className="font-bold text-xs uppercase tracking-wide text-foreground group-hover/drop:text-primary">
+                                  <h4 className="font-bold text-sm uppercase tracking-wide text-foreground group-hover/drop:text-primary">
                                     {dropItem.name}
                                   </h4>
                                 </div>
@@ -183,7 +183,7 @@ export default function Navbar() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-foreground/70 hover:text-primary font-bold text-xs uppercase tracking-widest px-3 py-2 rounded-md transition-all duration-200"
+                  className="text-foreground/70 hover:text-primary font-bold text-sm uppercase tracking-wide px-3 py-2 rounded-md transition-all duration-200"
                 >
                   {item.name}
                 </Link>
@@ -201,7 +201,7 @@ export default function Navbar() {
                 {theme === 'dark' ? <Moon className="w-5 h-5 text-primary" /> : <Sun className="w-5 h-5 text-orange-500" />}
               </button>
             )}
-            <Button className="rounded-full px-8 font-black uppercase tracking-widest text-[10px]">
+            <Button className="rounded-full px-8 font-black uppercase tracking-wide text-sm">
               Apply
             </Button>
           </div>
@@ -210,7 +210,7 @@ export default function Navbar() {
           <div className="md:hidden flex items-center justify-between w-full">
             <Link href="/" className="flex items-center gap-2">
               <img src="/assets/images/bharati_logo.png" className="h-8 w-auto object-contain" alt="BV" />
-              <span className="font-black text-sm tracking-tighter uppercase text-foreground">BVIMIT <span className="text-primary italic">Navi Mumbai</span></span>
+              <span className="font-black text-base tracking-tight uppercase text-foreground">BVIMIT <span className="text-primary italic">Navi Mumbai</span></span>
             </Link>
             
             <div className="flex items-center gap-3">
@@ -251,7 +251,7 @@ export default function Navbar() {
                     <div key={item.name} className="flex flex-col">
                       <button 
                         onClick={() => setActiveDropdown(activeDropdown === item.name ? null : item.name)}
-                        className="flex items-center justify-between w-full px-3 py-3 text-base text-foreground font-medium rounded-md hover:bg-muted transition-colors duration-200"
+                        className="flex items-center justify-between w-full px-3 py-3 text-lg text-foreground font-medium rounded-md hover:bg-muted transition-colors duration-200"
                       >
                         {item.name}
                         <ChevronDown className={`w-5 h-5 transition-transform duration-300 ${activeDropdown === item.name ? "rotate-180" : ""}`} />
@@ -275,7 +275,7 @@ export default function Navbar() {
                                   <div className="p-1.5 rounded-md shadow-sm bg-background text-primary border border-border">
                                     {dropItem.icon}
                                   </div>
-                                  <div className="text-sm font-semibold text-foreground">
+                                  <div className="text-base font-semibold text-foreground">
                                     {dropItem.name}
                                   </div>
                                 </Link>
@@ -292,7 +292,7 @@ export default function Navbar() {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="block px-3 py-3 text-base text-foreground font-medium rounded-md hover:bg-muted transition-colors duration-200"
+                    className="block px-3 py-3 text-lg text-foreground font-medium rounded-md hover:bg-muted transition-colors duration-200"
                     onClick={() => setIsOpen(false)}
                   >
                     {item.name}
@@ -301,7 +301,7 @@ export default function Navbar() {
               })}
               
               <div className="pt-4 px-3">
-                <Button className="w-full rounded-full py-6 font-black uppercase tracking-widest text-xs shadow-xl">
+                <Button className="w-full rounded-full py-6 font-black uppercase tracking-wide text-sm shadow-xl">
                   Apply Now 2026
                 </Button>
               </div>

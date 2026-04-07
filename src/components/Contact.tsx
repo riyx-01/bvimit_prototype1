@@ -76,25 +76,25 @@ export default function Contact() {
                   sub: "Connect with graduates"
                 }
               ].map((item, i) => (
-                <div key={i} className="group p-8 bg-card border border-border/50 rounded-[2rem] hover:border-primary/30 transition-all duration-300">
-                  <div className="p-3 bg-primary/10 text-primary w-fit rounded-xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors duration-500">
-                    <item.icon className="h-5 w-5" />
+                <div key={i} className="group p-10 neu-box border border-border/30 hover:border-primary/40 transition-all duration-300">
+                  <div className="p-4 bg-primary/10 text-primary w-fit rounded-xl mb-8 group-hover:bg-primary group-hover:text-white shadow-inner transition-colors duration-500">
+                    <item.icon className="h-6 w-6" />
                   </div>
-                  <h4 className="text-lg font-black text-foreground mb-1 tracking-tight">{item.title}</h4>
-                  <p className="text-sm font-bold text-primary mb-2 line-clamp-1">{item.details}</p>
-                  <p className="text-xs text-muted-foreground font-bold">{item.sub}</p>
+                  <h4 className="text-xl font-black text-foreground mb-2 tracking-tight">{item.title}</h4>
+                  <p className="text-base font-bold text-primary mb-3 line-clamp-1">{item.details}</p>
+                  <p className="text-sm text-muted-foreground font-black uppercase tracking-widest">{item.sub}</p>
                 </div>
               ))}
             </div>
 
             {/* Quick Support Card */}
-            <div className="p-10 bg-primary/5 rounded-[2.5rem] border border-primary/10 flex items-center gap-8">
-              <div className="h-20 w-20 rounded-full bg-primary/10 flex items-center justify-center border-4 border-white dark:border-card shadow-xl shrink-0">
-                <Clock className="h-8 w-8 text-primary" />
+            <div className="p-12 neu-box bg-primary/5 flex items-center gap-10">
+              <div className="h-24 w-24 rounded-full bg-primary/10 flex items-center justify-center border-4 border-white dark:border-card shadow-xl shrink-0">
+                <Clock className="h-10 w-10 text-primary" />
               </div>
               <div>
-                <h4 className="text-xl font-black text-foreground mb-1">Administrative Hours</h4>
-                <p className="text-muted-foreground font-bold leading-relaxed">
+                <h4 className="text-2xl font-black text-foreground mb-2">Administrative Hours</h4>
+                <p className="text-lg text-muted-foreground font-bold leading-relaxed">
                   Our office is open from Monday to Saturday for on-campus visits and document verification.
                 </p>
               </div>
@@ -107,36 +107,36 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
-            className="bg-card p-10 md:p-12 rounded-[3rem] border border-border/50 shadow-2xl shadow-primary/5"
+            className="neu-box p-12 md:p-16 border border-border/30"
           >
-            <div className="mb-10">
-              <h3 className="text-3xl font-black text-foreground mb-2 tracking-tight">Inquiry Portal</h3>
-              <p className="text-muted-foreground font-bold">Please fill in your details and we will get back to you.</p>
+            <div className="mb-12">
+              <h3 className="text-4xl font-black text-foreground mb-3 tracking-tight">Inquiry Portal</h3>
+              <p className="text-lg text-muted-foreground font-bold leading-relaxed">Please fill in your details and we will get back to you.</p>
             </div>
             
-            <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label className="text-xs font-black uppercase tracking-widest text-muted-foreground ml-2">Full Name</label>
+            <form className="space-y-8" onSubmit={(e) => e.preventDefault()}>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="space-y-3">
+                  <label className="text-sm font-black uppercase tracking-widest text-muted-foreground ml-3">Full Name</label>
                   <input
                     type="text"
-                    className="w-full bg-muted/50 border border-border/50 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all font-bold placeholder:opacity-50"
+                    className="w-full bg-muted/30 border border-border/30 rounded-2xl px-8 py-5 focus:outline-none focus:ring-4 focus:ring-primary/20 transition-all font-bold text-lg placeholder:opacity-40"
                     placeholder="Enter your name"
                   />
                 </div>
-                <div className="space-y-2">
-                  <label className="text-xs font-black uppercase tracking-widest text-muted-foreground ml-2">Email Address</label>
+                <div className="space-y-3">
+                  <label className="text-sm font-black uppercase tracking-widest text-muted-foreground ml-3">Email Address</label>
                   <input
                     type="email"
-                    className="w-full bg-muted/50 border border-border/50 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all font-bold placeholder:opacity-50"
+                    className="w-full bg-muted/30 border border-border/30 rounded-2xl px-8 py-5 focus:outline-none focus:ring-4 focus:ring-primary/20 transition-all font-bold text-lg placeholder:opacity-40"
                     placeholder="name@email.com"
                   />
                 </div>
               </div>
 
-              <div className="space-y-2">
-                <label className="text-xs font-black uppercase tracking-widest text-muted-foreground ml-2">Subject</label>
-                <select className="w-full bg-muted/50 border border-border/50 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all font-bold">
+              <div className="space-y-3">
+                <label className="text-sm font-black uppercase tracking-widest text-muted-foreground ml-3">Subject</label>
+                <select className="w-full bg-muted/30 border border-border/30 rounded-2xl px-8 py-5 focus:outline-none focus:ring-4 focus:ring-primary/20 transition-all font-bold text-lg appearance-none">
                   <option>Admissions Inquiry</option>
                   <option>Transcript / Documentation</option>
                   <option>Placements & HR</option>
@@ -144,18 +144,18 @@ export default function Contact() {
                 </select>
               </div>
 
-              <div className="space-y-2">
-                <label className="text-xs font-black uppercase tracking-widest text-muted-foreground ml-2">Message</label>
+              <div className="space-y-3">
+                <label className="text-sm font-black uppercase tracking-widest text-muted-foreground ml-3">Message</label>
                 <textarea
-                  rows={4}
-                  className="w-full bg-muted/50 border border-border/50 rounded-2xl px-6 py-4 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all font-bold placeholder:opacity-50 resize-none"
+                  rows={5}
+                  className="w-full bg-muted/30 border border-border/30 rounded-2xl px-8 py-5 focus:outline-none focus:ring-4 focus:ring-primary/20 transition-all font-bold text-lg placeholder:opacity-40 resize-none"
                   placeholder="How can we help you today?"
                 />
               </div>
 
-              <Button size="lg" className="w-full rounded-2xl h-16 font-black uppercase tracking-widest text-sm shadow-xl shadow-primary/20 group">
+              <Button size="lg" className="w-full rounded-2xl h-20 font-black uppercase tracking-widest text-base shadow-2xl shadow-primary/20 group">
                 Send Message
-                <Send className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
+                <Send className="ml-3 h-5 w-5 transition-transform group-hover:translate-x-2 group-hover:-translate-y-2" />
               </Button>
             </form>
           </motion.div>

@@ -1,6 +1,19 @@
 import type { Metadata } from "next";
+import { Outfit, Instrument_Sans } from "next/font/google";
 import "@/index.css";
 import { Providers } from "./providers";
+
+const outfit = Outfit({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-outfit",
+});
+
+const instrumentSans = Instrument_Sans({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-instrument",
+});
 
 export const metadata: Metadata = {
     title: "BVIMIT",
@@ -19,7 +32,7 @@ export default function RootLayout({
 }>) {
     return (
         <html lang="en" suppressHydrationWarning data-scroll-behavior="smooth">
-            <body>
+            <body className={`${outfit.variable} ${instrumentSans.variable} font-sans antialiased`}>
                 <Providers>{children}</Providers>
             </body>
         </html>

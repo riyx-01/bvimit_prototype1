@@ -40,96 +40,109 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
 }
 
 /* BVIMIT THEME - Maestro Image Extraction */
 :root {
   --radius: 0.75rem;
 
-  /* Deep Ocean Light Mode Mapping */
-  --background: #F8F9FA; 
-  --foreground: #111827; 
-  --card: #FFFFFF;
-  --card-foreground: #111827;
-  --popover: #FFFFFF;
-  --popover-foreground: #111827;
+  /* Soft Matte UI Light Mode Mapping */
+  --background: #f8f9fa; 
+  --foreground: #11375c; 
+  --card: #f8f9fa;
+  --card-foreground: #11375c;
+  --popover: #f8f9fa;
+  --popover-foreground: #11375c;
 
   /* Primary Accent & Brand Colors */
-  --primary: #0A9396; 
-  --primary-foreground: #ffffff;
-  --secondary: #94D2BD; 
-  --secondary-foreground: #111827;
+  --primary: #11375c; 
+  --primary-foreground: #f8f9fa;
+  --secondary: #f8f9fa; 
+  --secondary-foreground: #11375c;
 
-  --muted: #E5E7EB;
-  --muted-foreground: #6B7280;
+  --muted: #edf1f4;
+  --muted-foreground: #4a5d7c;
 
-  --accent: #94D2BD; 
-  --accent-foreground: #111827;
+  --accent: #11375c; 
+  --accent-foreground: #f8f9fa;
 
   --destructive: #ef4444; 
-  --border: #E5E7EB;
-  --input: #E5E7EB;
-  --ring: #0A9396;
+  --border: #edf1f4;
+  --input: #f8f9fa;
+  --ring: #11375c;
 
   /* Charts */
-  --chart-1: #0A9396;
-  --chart-2: #111827;
+  --chart-1: #11375c;
+  --chart-2: #11375c;
   --chart-3: #94D2BD;
   --chart-4: #E9ECEF;
   --chart-5: #38bdf8;
 
   /* Sidebar */
-  --sidebar: #ffffff;
-  --sidebar-foreground: #111827;
-  --sidebar-primary: #0A9396;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #E5E7EB;
-  --sidebar-accent-foreground: #111827;
-  --sidebar-border: #E5E7EB;
-  --sidebar-ring: #0A9396;
+  --sidebar: #f8f9fa;
+  --sidebar-foreground: #11375c;
+  --sidebar-primary: #11375c;
+  --sidebar-primary-foreground: #f8f9fa;
+  --sidebar-accent: #edf1f4;
+  --sidebar-accent-foreground: #11375c;
+  --sidebar-border: #edf1f4;
+  --sidebar-ring: #11375c;
+
+  /* Neumorphic shadow variables */
+  --neu-bg: #f8f9fa;
+  --neu-shadow-light: #ffffff;
+  --neu-shadow-dark: #d6dde5;
 }
 
 .dark {
-  /* Deep Ocean Dark Mode Mapping (Inverted) */
-  --background: #111827; 
-  --foreground: #F8F9FA;
-  --card: #1F2937; 
-  --card-foreground: #F8F9FA;
-  --popover: #1F2937;
-  --popover-foreground: #F8F9FA;
+  /* Soft Matte UI Dark Mode Mapping */
+  --background: #11375c; 
+  --foreground: #f8f9fa;
+  --card: #11375c; 
+  --card-foreground: #f8f9fa;
+  --popover: #11375c;
+  --popover-foreground: #f8f9fa;
 
-  --primary: #0A9396; 
-  --primary-foreground: #ffffff;
-  --secondary: #1F2937; 
-  --secondary-foreground: #F8F9FA;
+  --primary: #f8f9fa; 
+  --primary-foreground: #11375c;
+  --secondary: #11375c; 
+  --secondary-foreground: #f8f9fa;
 
-  --muted: #374151;
-  --muted-foreground: #9CA3AF;
+  --muted: #1a4a75;
+  --muted-foreground: #a9c1d6;
 
-  --accent: #0A9396; 
-  --accent-foreground: #ffffff;
+  --accent: #f8f9fa; 
+  --accent-foreground: #11375c;
 
   --destructive: #ef4444;
-  --border: #374151;
-  --input: #374151;
-  --ring: #0A9396;
+  --border: #1a4a75;
+  --input: #11375c;
+  --ring: #f8f9fa;
 
   /* Charts */
-  --chart-1: #0A9396;
-  --chart-2: #2A323D;
+  --chart-1: #f8f9fa;
+  --chart-2: #f8f9fa;
   --chart-3: #ADB5BD;
   --chart-4: #E9ECEF;
   --chart-5: #38bdf8;
 
   /* Sidebar */
-  --sidebar: #1F2937;
-  --sidebar-foreground: #F8F9FA;
-  --sidebar-primary: #0A9396;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #374151;
-  --sidebar-accent-foreground: #F8F9FA;
-  --sidebar-border: #374151;
-  --sidebar-ring: #0A9396;
+  --sidebar: #11375c;
+  --sidebar-foreground: #f8f9fa;
+  --sidebar-primary: #f8f9fa;
+  --sidebar-primary-foreground: #11375c;
+  --sidebar-accent: #1a4a75;
+  --sidebar-accent-foreground: #f8f9fa;
+  --sidebar-border: #1a4a75;
+  --sidebar-ring: #f8f9fa;
+
+  /* Neumorphic shadow variables */
+  --neu-bg: #11375c;
+  --neu-shadow-light: #184c7d;
+  --neu-shadow-dark: #0a223a;
 }
 
 @layer base {
@@ -138,7 +151,10 @@
   }
   body {
     @apply bg-background text-foreground font-sans;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: var(--font-instrument), sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: var(--font-outfit), sans-serif;
   }
   button:not([disabled]),
   [role="button"]:not([disabled]) {
@@ -148,5 +164,175 @@
   /* Smooth scrolling for anchor links */
   html {
     scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Soft Matte UI - Sitewide Neumorphic Utilities */
+  .neu-box {
+    background: var(--neu-bg);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    box-shadow: -3px -3px 7px var(--neu-shadow-light),
+                 2px 2px 5px var(--neu-shadow-dark);
+    transition: all 0.3s ease;
+  }
+
+  .neu-input {
+    background: var(--neu-bg);
+    border-radius: 25px;
+    box-shadow: inset 2px 2px 5px var(--neu-shadow-dark),
+                inset -5px -5px 10px var(--neu-shadow-light);
+    outline: none;
+    border: none;
+    transition: all 0.3s ease;
+  }
+  
+  .neu-input:focus {
+    box-shadow: inset 1px 1px 2px var(--neu-shadow-dark),
+                inset -1px -1px 2px var(--neu-shadow-light);
+  }
+
+  .neu-button {
+    background: var(--neu-bg);
+    border-radius: 25px;
+    box-shadow: 2px 2px 5px var(--neu-shadow-dark),
+               -5px -5px 10px var(--neu-shadow-light);
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .neu-button:focus, .neu-button:active {
+    box-shadow: inset 2px 2px 5px var(--neu-shadow-dark),
+               inset -5px -5px 10px var(--neu-shadow-light);
+  }
+
+  .neu-button:hover {
+    color: var(--primary);
+  }
+
+  /* Specific structure matching user's reference exactly */
+  .content {
+    width: 330px;
+    padding: 40px 30px;
+    background: var(--neu-bg);
+    border-radius: 10px;
+    box-shadow: -3px -3px 7px var(--neu-shadow-light),
+                 2px 2px 5px var(--neu-shadow-dark);
+  }
+
+  .content .text {
+    font-size: 33px;
+    font-weight: 600;
+    margin-bottom: 35px;
+    color: var(--foreground);
+  }
+
+  .field {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    position: relative;
+    margin-bottom: 20px;
+  }
+
+  .field .input {
+    height: 100%;
+    width: 100%;
+    padding-left: 45px;
+    outline: none;
+    border: none;
+    font-size: 18px;
+    background: var(--neu-bg);
+    color: var(--foreground);
+    border-radius: 25px;
+    box-shadow: inset 2px 2px 5px var(--neu-shadow-dark),
+                inset -5px -5px 10px var(--neu-shadow-light);
+  }
+
+  .field .input:focus {
+    box-shadow: inset 1px 1px 2px var(--neu-shadow-dark),
+                inset -1px -1px 2px var(--neu-shadow-light);
+  }
+
+  .field .span {
+    position: absolute;
+    color: var(--foreground);
+    width: 50px;
+    line-height: 55px;
+  }
+  
+  .field .span svg path {
+    fill: var(--foreground);
+  }
+
+  .field .label {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 45px;
+    pointer-events: none;
+    color: var(--muted-foreground);
+    transition: all 0.3s ease;
+  }
+
+  .field .input:valid ~ label,
+  .field .input:focus ~ label {
+    opacity: 0;
+  }
+
+  .forgot-pass {
+    text-align: left;
+    margin: 10px 0 10px 5px;
+  }
+
+  .forgot-pass a {
+    font-size: 16px;
+    color: var(--muted-foreground);
+    text-decoration: none;
+  }
+
+  .forgot-pass:hover a {
+    text-decoration: underline;
+  }
+
+  .button {
+    margin: 15px 0;
+    width: 100%;
+    height: 50px;
+    font-size: 18px;
+    line-height: 50px;
+    font-weight: 600;
+    background: var(--neu-bg);
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: var(--foreground);
+    box-shadow: 2px 2px 5px var(--neu-shadow-dark),
+               -5px -5px 10px var(--neu-shadow-light);
+  }
+
+  .button:focus {
+    color: var(--primary);
+    box-shadow: inset 2px 2px 5px var(--neu-shadow-dark),
+               inset -5px -5px 10px var(--neu-shadow-light);
+  }
+
+  .sign-up {
+    margin: 10px 0;
+    color: var(--foreground);
+    font-size: 16px;
+  }
+
+  .sign-up a {
+    color: var(--primary);
+    text-decoration: none;
+  }
+
+  .sign-up a:hover {
+    text-decoration: underline;
   }
 }

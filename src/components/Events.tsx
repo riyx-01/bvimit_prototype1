@@ -75,40 +75,40 @@ export default function Events() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="group bg-card rounded-[2.5rem] overflow-hidden border border-border/50 hover:border-primary/40 transition-all duration-500 shadow-sm hover:shadow-2xl hover:shadow-primary/5"
+              className="group neu-box overflow-hidden border border-border/30 hover:border-primary/40 transition-all duration-500 shadow-sm"
             >
-              <div className="relative h-64 overflow-hidden">
+              <div className="relative h-72 overflow-hidden">
                 <img 
                   src={event.image || "https://images.unsplash.com/photo-1540575467063-178a50c2df87"} 
                   alt={event.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 brightness-[0.8] group-hover:brightness-100" 
                 />
-                <div className="absolute top-6 left-6 flex flex-col items-center justify-center bg-white dark:bg-card border border-border/10 p-3 rounded-2xl shadow-2xl min-w-[65px]">
-                  <span className="text-xl font-black text-primary leading-none">{event.date.split(' ')[0]}</span>
-                  <span className="text-[10px] font-black uppercase text-muted-foreground mt-1">{event.date.split(' ')[1]}</span>
+                <div className="absolute top-8 left-8 flex flex-col items-center justify-center bg-white dark:bg-card border border-border/10 p-4 rounded-2xl shadow-2xl min-w-[75px]">
+                  <span className="text-2xl font-black text-primary leading-none">{event.date.split(' ')[0]}</span>
+                  <span className="text-xs font-black uppercase text-muted-foreground mt-1">{event.date.split(' ')[1]}</span>
                 </div>
-                <div className="absolute bottom-6 left-6 flex gap-2">
-                  <span className="px-4 py-1.5 bg-primary/90 text-white text-[10px] font-black uppercase tracking-widest rounded-full backdrop-blur-xl border border-white/20">
+                <div className="absolute bottom-8 left-8 flex gap-3">
+                  <span className="px-5 py-2 bg-primary/90 text-white text-xs font-black uppercase tracking-widest rounded-full backdrop-blur-xl border border-white/20">
                     {event.category}
                   </span>
                 </div>
               </div>
               
-              <div className="p-10">
-                <h3 className="text-2xl font-black text-foreground mb-4 leading-tight group-hover:text-primary transition-colors tracking-tight">
+              <div className="p-12">
+                <h3 className="text-3xl font-black text-foreground mb-5 leading-tight group-hover:text-primary transition-colors tracking-tight">
                   {event.title}
                 </h3>
-                <p className="text-muted-foreground text-sm font-bold leading-relaxed mb-8 line-clamp-3">
+                <p className="text-muted-foreground text-lg font-bold leading-relaxed mb-10 line-clamp-3">
                   {event.description}
                 </p>
                 
-                <div className="flex items-center justify-between pt-6 border-t border-border/50">
-                  <div className="flex items-center text-[10px] font-black text-muted-foreground uppercase tracking-widest">
-                    <MapPin className="h-4 w-4 mr-2 text-primary" />
+                <div className="flex items-center justify-between pt-8 border-t border-border/50">
+                  <div className="flex items-center text-xs font-black text-muted-foreground uppercase tracking-widest">
+                    <MapPin className="h-5 w-5 mr-3 text-primary" />
                     Belapur Campus
                   </div>
-                  <Button variant="ghost" size="sm" className="text-primary font-black hover:bg-transparent p-0 group/btn h-auto">
-                    Details <ExternalLink className="h-4 w-4 ml-1.5 transition-transform group-hover/btn:translate-x-1" />
+                  <Button variant="ghost" size="sm" className="text-primary font-black text-base hover:bg-transparent p-0 group/btn h-auto">
+                    Details <ExternalLink className="h-5 w-5 ml-2 transition-transform group-hover/btn:translate-x-2" />
                   </Button>
                 </div>
               </div>

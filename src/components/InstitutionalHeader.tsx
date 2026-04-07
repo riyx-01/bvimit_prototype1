@@ -38,13 +38,13 @@ export default function InstitutionalHeader() {
               <img
                 src="/assets/images/bharati_logo.png"
                 alt="BVIMIT Logo"
-                className="h-12 md:h-16 lg:h-20 w-auto object-contain transition-transform group-hover:rotate-[5deg]"
+                className="h-24 md:h-32 lg:h-40 w-auto object-contain transition-transform group-hover:rotate-[3deg] dark:invert dark:brightness-[1.2]"
               />
             </motion.div>
- 
+
             <div className="flex flex-col items-center md:items-start text-center md:text-left">
               <h1 className="text-foreground font-black text-base sm:text-lg md:text-2xl lg:text-3xl tracking-tighter uppercase leading-tight transition-colors duration-300 mb-0.5 group-hover:text-primary">
-                Bharatividyapeeth
+                Bharati Vidyapeeth's
               </h1>
               <p className="text-muted-foreground text-[7px] sm:text-[9px] md:text-xs lg:text-sm font-black tracking-widest uppercase opacity-70">
                 Institute of Management & Information Technology
@@ -53,26 +53,25 @@ export default function InstitutionalHeader() {
           </Link>
 
           {/* Recognition Badges - Hidden on very small screens, displayed elegantly on others */}
-          <div className="flex items-center justify-center gap-4 sm:gap-8 w-full md:w-auto">
-            <div className="flex items-center gap-2 sm:gap-4 py-1.5 sm:py-2 px-3 sm:px-4 border border-border/30 rounded-xl bg-muted/20">
+          <div className="flex items-center justify-center gap-6 sm:gap-10 w-full md:w-auto">
+            <div className="flex items-center gap-4 sm:gap-6 py-3 px-6 neu-box group/naac">
               <div className="flex flex-col items-center">
-                <span className="text-[6px] sm:text-[8px] font-black uppercase text-muted-foreground tracking-tighter leading-none mb-0.5">NAAC</span>
-                <div className="text-sm sm:text-xl font-black text-primary leading-none tracking-tighter">A+</div>
-                <span className="text-[5px] sm:text-[7px] font-black uppercase text-primary leading-none mt-0.5 whitespace-nowrap">Grade (3rd Cycle)</span>
+                <span className="text-[8px] sm:text-[10px] font-black uppercase text-muted-foreground tracking-tighter leading-none mb-1">NAAC</span>
+                <div className="text-xl sm:text-3xl font-black text-primary leading-none tracking-tighter">A+</div>
+                <span className="text-[6px] sm:text-[8px] font-black uppercase text-primary leading-none mt-1 whitespace-nowrap">Grade (3rd Cycle)</span>
               </div>
-              <div className="w-px h-6 sm:h-10 bg-border/50" />
               <img
                 src="/assets/images/logo_50years.png"
                 alt="Jubilee Logo"
-                className="h-7 sm:h-9 md:h-12 w-auto object-contain"
+                className="h-14 sm:h-18 md:h-24 w-auto object-contain transition-transform group-hover/naac:scale-110 dark:invert dark:brightness-[1.2]"
               />
             </div>
-            
+
             <Link href="/virtual-tour" className="hidden sm:block cursor-pointer">
               <motion.div
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-primary text-white font-black text-[9px] md:text-[10px] uppercase tracking-widest px-4 md:px-6 py-2 md:py-2.5 rounded-full shadow-lg shadow-primary/20 whitespace-nowrap"
+                className="bg-primary text-primary-foreground font-black text-[10px] md:text-[12px] uppercase tracking-widest px-6 md:px-8 py-3 md:py-4 rounded-full shadow-lg shadow-primary/20 whitespace-nowrap border-2 border-primary/20"
               >
                 Virtual Tour
               </motion.div>
