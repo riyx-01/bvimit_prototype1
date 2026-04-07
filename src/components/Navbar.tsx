@@ -6,7 +6,7 @@ import {
   Menu, X, ChevronDown, MonitorSmartphone, GraduationCap, 
   Info, Building, Target, User, Users, ShieldCheck, FileText, 
   Map, Server, Briefcase, Award, Sun, Moon,
-  Home, Globe, BookOpen, Newspaper, Microscope, TrendingUp,
+  Home, Globe, Newspaper, TrendingUp,
   Handshake, Star, Library, FlaskConical, LayoutGrid
 } from "lucide-react";
 import { Button } from "@/components/ui/button";

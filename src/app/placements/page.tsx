@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { TrendingUp, Award, Users, Building2, Target, Briefcase, GraduationCap, Laptop, Lightbulb, CheckCircle, ArrowRight } from "lucide-react";
+import { TrendingUp, Award, Users, Building2, Target, Briefcase, GraduationCap, Laptop, Lightbulb, CheckCircle } from "lucide-react";
 import InstitutionalHeader from "@/components/InstitutionalHeader";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BookOpen, GraduationCap, Microscope, Code } from "lucide-react";
+import { BookOpen, GraduationCap, Code } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Courses() {

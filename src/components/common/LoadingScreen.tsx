@@ -4,16 +4,13 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
 
 export default function LoadingScreen() {
-  const [percent, setPercent] = useState(0);
-
   // Advanced logic precisely detecting internal routing vs hard user intent
   const [isVisible, setIsVisible] = useState(true);
-
   useEffect(() => {
     // Only check load status after client-side mount to prevent hydration mismatch
     if (typeof window !== "undefined") {
       const hasLoadedBefore = sessionStorage.getItem("bvimit_initial_load");
-      const navEntry = window.performance?.getEntriesByType("navigation")[0] as any;
+      const navEntry = window.performance?.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined;
       const isIntendedReload = navEntry?.type === "reload";
 
       if (hasLoadedBefore === "true" && !isIntendedReload) {
@@ -32,20 +29,9 @@ export default function LoadingScreen() {
     }
 
     // Simulated progress for perceived performance
-    const interval = setInterval(() => {
-      setPercent((prev) => {
-        if (prev >= 100) {
-          clearInterval(interval);
-          setTimeout(() => setIsVisible(false), 300); // Faster fade out
-          return 100;
-        }
-        // Much faster progression
-        const increment = Math.max(2, (100 - prev) / 5);
-        return Math.min(100, prev + increment);
-      });
-    }, 40);
+    const timeout = setTimeout(() => setIsVisible(false), 2000); 
 
-    return () => clearInterval(interval);
+    return () => clearTimeout(timeout);
   }, [isVisible]);
 
   if (!isVisible) return null;

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Bell, Calendar, ExternalLink } from "lucide-react";
+import { Calendar, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function Announcements() {

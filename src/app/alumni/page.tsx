@@ -2,14 +2,13 @@
 
 import { motion } from "framer-motion";
 import { 
-  Users, GraduationCap, Heart, Briefcase, Calendar, 
-  MapPin, Globe, Star, ArrowRight, MessageCircle, 
+  Briefcase, Calendar, Globe, MessageCircle, 
   ShieldCheck, Award
 } from "lucide-react";
 import InstitutionalHeader from "@/components/InstitutionalHeader";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import Link from 'next/link';
+
 
 export default function AlumniPage() {
   const fadeIn = {

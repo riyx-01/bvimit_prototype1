@@ -1,7 +1,7 @@
 "use client";
 
 import { use } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { 
   ArrowLeft, GraduationCap, Briefcase, Mail, 
   Download, Award, BookOpen, Globe, Microscope, Book

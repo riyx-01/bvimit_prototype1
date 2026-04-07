@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Users, GraduationCap, Briefcase, Mail, ArrowRight, Microscope } from "lucide-react";
+import { GraduationCap, Briefcase, Mail, ArrowRight, Microscope } from "lucide-react";
 import Link from "next/link";
 import facultyData from "@/data/faculty.json";
 import InstitutionalHeader from "@/components/InstitutionalHeader";

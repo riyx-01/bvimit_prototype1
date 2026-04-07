@@ -42,12 +42,18 @@ export default function VirtualTourPage() {
   }, []);
 
   const requestGyroscopePermission = async () => {
+    const DeviceOrientationEventSafe = (window as unknown as { 
+      DeviceOrientationEvent?: { 
+        requestPermission?: () => Promise<PermissionState> 
+      } 
+    }).DeviceOrientationEvent;
+
     if (
-      typeof (window as any).DeviceOrientationEvent !== "undefined" &&
-      typeof (window as any).DeviceOrientationEvent.requestPermission === "function"
+      DeviceOrientationEventSafe &&
+      typeof DeviceOrientationEventSafe.requestPermission === "function"
     ) {
       try {
-        const state = await (window as any).DeviceOrientationEvent.requestPermission();
+        const state = await DeviceOrientationEventSafe.requestPermission();
         if (state === "granted") {
           setPermissionRequested(true);
         }
